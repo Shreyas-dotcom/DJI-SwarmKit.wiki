@@ -1,4 +1,4 @@
-# ## ### Welcome to the dji-swarmkit installation wiki!
+# Welcome to the dji-swarmkit installation wiki!
 
 Software Needed: 
 1. Jetbrains Pycharm

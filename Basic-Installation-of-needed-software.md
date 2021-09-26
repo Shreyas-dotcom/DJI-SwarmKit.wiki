@@ -15,6 +15,7 @@ Software Needed:
 
 1) Ensure you have at least 30GB of storage for Windows
 2) Download this file (Make sure you select Mac): https://www.oracle.com/virtualization/technologies/vm/downloads/virtualbox-downloads.html
+
 3)Go To: https://www.microsoft.com/en-gb/software-download/windows10ISO
 4) Select Windows 10 ( As the addition)
 5)Select English International for language

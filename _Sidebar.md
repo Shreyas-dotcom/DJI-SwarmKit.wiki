@@ -1,0 +1,1 @@
+This is a work in progress project. Feel free to report Bugs in the Issues Tab. We look forward to more documentation & code. Check out our website [Here!](bit.ly/phoenix_squadron)

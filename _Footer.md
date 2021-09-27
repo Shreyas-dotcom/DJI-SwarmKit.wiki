@@ -1,2 +1,2 @@
-Check out our website at [Here!](bit.ly/phoenix_squadron)
+Check out our website [Here!](bit.ly/phoenix_squadron)
 
